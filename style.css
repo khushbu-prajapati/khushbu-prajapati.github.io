@@ -635,3 +635,37 @@ footer p {
     transform: none;
   }
 }
+
+/* Professional Experience */
+.experience-list {
+  padding-left: 20px;
+  margin: 16px 0;
+}
+
+.experience-list li {
+  margin-bottom: 10px;
+  line-height: 1.7;
+  color: var(--text-secondary, #aab4c3);
+}
+
+.timeline-company {
+  margin-top: 6px;
+  font-weight: 600;
+  color: var(--text-secondary, #aab4c3);
+}
+
+.education-score {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.education-score span {
+  padding: 8px 12px;
+  border: 1px solid rgba(45, 212, 191, 0.25);
+  border-radius: 8px;
+  color: #2dd4bf;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
